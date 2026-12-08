@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: 8.1.1
-      - run: unzip tvarmor_mod_forge_1.20.1.zip
+      - run: unzip "tvarmor_mod_forge_1.20.1 (1).zip"
       - run: cd tvarmor_mod && gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
